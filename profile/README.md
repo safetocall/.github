@@ -1,8 +1,8 @@
 # SafeToCall
 
-SafeToCall checks a smart contract or token before an AI agent or a wallet sends to it. You give it a chain and an address. It answers `no_flags_found`, `caution` or `stop`, with the reason and a `not_checked` list.
+Contracts can change after you approve them. Before an AI agent or a wallet sends, SafeToCall reads a smart contract or token: was the code replaced in the last 7 days, who can change it, and is a change waiting. For tokens it also reads what the owner can do, such as minting or pausing. You give it a chain and an address. It answers `no_flags_found`, `caution` or `stop`, with the reason and a `not_checked` list.
 
-It is read-only. The service never receives your wallet key and never sends a transaction. It is not an audit, and `no_flags_found` means that no warning sign was found in the checks that ran.
+It is read-only. The service never receives your wallet key and never sends a transaction. A `stop` is advice that your wallet or your code has to enforce. It is not an audit, and `no_flags_found` means that no warning sign was found in the checks that ran.
 
 ## What it reads
 
